@@ -4,7 +4,7 @@ description: "将当前仓库的改动整理为规范的 git 提交并推送到�
 description_zh: "提交并推送：先确认再执行，不跳过钩子、不强推、不猜测提交范围。"
 examples_zh:
   - "/commit-and-push"
-  - "/commit-and-push 只提交简历相关改动，不推送"
+  - "/commit-and-push 只提交文档相关改动，不推送"
 disable-model-invocation: true
 agent_created: true
 ---
