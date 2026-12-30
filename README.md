@@ -6,7 +6,7 @@
 
 | 技能 | 用途 | 调用 |
 |---|---|---|
-| `commit-and-push` | 检查状态、审阅 diff、按 Git 规范拟定提交信息，确认后 commit 并 push 当前分支 | `/commit-and-push` |
+| `commit-and-push` | 检查状态、审阅 diff、按 Git 规范拟定提交信息，默认免确认直接 commit 并 push 当前分支（命中安全红线或指定「先看方案 / 只提交不推送」时暂停） | `/commit-and-push` |
 | `prompt-smith` | 把口语化、含糊的 prompt 改写成极简但任务极具体的 Agent 指令，默认只输出改写稿不执行 | `/prompt-smith` |
 
 两个技能均设置了 `disable-model-invocation: true`：默认不自动加载，只在手动输入对应命令时触发。
